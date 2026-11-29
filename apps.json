@@ -74,12 +74,19 @@
       "localizedDescription": "Stable releases for SunPad.",
       "iconURL": "https://avatars.githubusercontent.com/u/56282582?v=4",
       "tintColor": "4A90E2",
-      "version": "0.3.2",
-      "versionDate": "2026-11-15",
-      "versionDescription": "[Stable] SunPad 0.3.2 (build 20) changes how the on-screen touch controls behave when a game controller is connected on iPhone and iPad (#86).\n\n- While a controller has hidden the touch controls, **Show Touch Controls** appears at the top of the three-dot menu. It brings them back with the controller still c",
-      "downloadURL": "https://github.com/chrissotraidis/sunpad/releases/download/v0.3.2/SunPad-v0.3.2-ios-unsigned.ipa",
-      "size": 12893285,
+      "version": "0.4.0",
+      "versionDate": "2026-11-28",
+      "versionDescription": "[Stable] Version 0.4.0, build 22, replaces SunPad's engine. The game now runs as the\nSuper Mario Sunshine decompilation compiled to native arm64 code, through\n[sms-pc-port](https://github.com/chasem-dev/sms-pc-port) by chasem-dev and\ncontributors, drawing through MoltenVK to Metal. The app around it is the s",
+      "downloadURL": "https://github.com/chrissotraidis/sunpad/releases/download/v0.4.0/SunPad-v0.4.0-ios-unsigned.ipa",
+      "size": 6010294,
       "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/chrissotraidis/sunpad/releases/download/v0.4.0/SunPad-v0.4.0-ios-unsigned.ipa",
+          "size": 6010294,
+          "localizedDescription": "[Stable] Version 0.4.0, build 22, replaces SunPad's engine. The game now runs as the\nSuper Mario Sunshine decompilation compiled to native arm64 code, through\n[sms-pc-port](https://github.com/chasem-dev/sms-pc-port) by chasem-dev and\ncontributors, drawing through MoltenVK to Metal. The app around it is the s"
+        },
         {
           "version": "0.3.2",
           "date": "2026-11-15",
@@ -211,12 +218,19 @@
       "localizedDescription": "Stable releases for KartPad.",
       "iconURL": "https://avatars.githubusercontent.com/u/56282582?v=4",
       "tintColor": "4A90E2",
-      "version": "0.8.12",
-      "versionDate": "2026-11-20",
-      "versionDescription": "[Stable] KartPad 0.8.12 (build 278) tells Android players which graphics driver suits their phone, adds an experimental 120 FPS mode for fast Android phones, keeps the iPhone and iPad controller mapping open while you change buttons, brings two runtime fixes to the Mac, and stops custom GPU drivers on Snapdr",
-      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.12/KartPad-v0.8.12-ios-for-padmint.ipa",
-      "size": 9451630,
+      "version": "0.8.13",
+      "versionDate": "2026-11-28",
+      "versionDescription": "[Stable] KartPad 0.8.13 (build 279) fixes the Retro Rewind crash after a Grand Prix for players who use Retro Rewind in a language other than English, puts the speed settings into one **Speed** choice on Android, iPhone and iPad, decodes the menu movies natively so cup and course select keep up better on slo",
+      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.13/KartPad-v0.8.13-ios-for-padmint.ipa",
+      "size": 9462815,
       "versions": [
+        {
+          "version": "0.8.13",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.13/KartPad-v0.8.13-ios-for-padmint.ipa",
+          "size": 9462815,
+          "localizedDescription": "[Stable] KartPad 0.8.13 (build 279) fixes the Retro Rewind crash after a Grand Prix for players who use Retro Rewind in a language other than English, puts the speed settings into one **Speed** choice on Android, iPhone and iPad, decodes the menu movies natively so cup and course select keep up better on slo"
+        },
         {
           "version": "0.8.12",
           "date": "2026-11-20",
@@ -419,13 +433,6 @@
           "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.7.0/KartPad-v0.7.0-ios-unsigned.ipa",
           "size": 8632972,
           "localizedDescription": "[Stable] **Superseded by [KartPad 0.7.1](https://github.com/chrissotraidis/kartpad/releases/tag/v0.7.1)**, which keeps your 0.7.0 game pack. PadForge is now called [PadMint](https://github.com/chrissotraidis/padmint).\n\nKartPad 0.7.0 for Android and iPhone/iPad. **This is the last update that needs a new game"
-        },
-        {
-          "version": "0.6.1",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.6.1/KartPad-v0.6.1-ios-unsigned.ipa",
-          "size": 8633028,
-          "localizedDescription": "[Stable] **Superseded by [KartPad 0.7.0](https://github.com/chrissotraidis/kartpad/releases/tag/v0.7.0)**, which keeps your game pack working across future updates.\n\nKartPad 0.6.1 for Android and iPhone/iPad. The apps below contain no game code: you make the game part yourself with [PadMint](https://github.c"
         }
       ]
     },
@@ -881,12 +888,19 @@
       "localizedDescription": "Nightly releases for ARMSX2.",
       "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX2/main/assets/icon.png",
       "tintColor": "D0021B",
-      "version": "nightly-20261125",
-      "versionDate": "2026-11-25",
+      "version": "nightly-20261128",
+      "versionDate": "2026-11-28",
       "versionDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261125/ARMSX2-nightly-20261125-d4fe08faeb-iOS-arm64.ipa",
-      "size": 41389234,
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261128/ARMSX2-nightly-20261128-c727c2d13c-iOS-arm64.ipa",
+      "size": 41401943,
       "versions": [
+        {
+          "version": "nightly-20261128",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261128/ARMSX2-nightly-20261128-c727c2d13c-iOS-arm64.ipa",
+          "size": 41401943,
+          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
+        },
         {
           "version": "nightly-20261125",
           "date": "2026-11-25",
@@ -920,20 +934,6 @@
           "date": "2026-11-21",
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261121/ARMSX2-nightly-20261121-8bee9fff99-iOS-arm64.ipa",
           "size": 40743520,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64-4K-pages.AppImage on most distr"
-        },
-        {
-          "version": "nightly-20261120",
-          "date": "2026-11-20",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261120/ARMSX2-nightly-20261120-1d1c26d8a2-iOS-arm64.ipa",
-          "size": 40427581,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64-4K-pages.AppImage on most distr"
-        },
-        {
-          "version": "nightly-20261114",
-          "date": "2026-11-14",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261114/ARMSX2-nightly-20261114-6d9511e29e-iOS-arm64.ipa",
-          "size": 40717380,
           "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64-4K-pages.AppImage on most distr"
         }
       ]
