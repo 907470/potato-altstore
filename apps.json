@@ -646,12 +646,19 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.8",
-      "versionDate": "2026-11-17",
-      "versionDescription": "[Stable] Added recomp launcher support and some other junk type stuff\n\n## Issues closed\n\n- #887 MacOS Closing game just keeps reopening\n- #960 Missing sounds for logging off & walking into NPCs\n- #1151 [Gold] Following up of #1127\n- #1153 Battle hooks can't gate whether an action happens at all\n- #1154 Red r",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.8/gen1recomp%2B%2B-0.4.8-ios.ipa",
-      "size": 44801773,
+      "version": "0.4.9",
+      "versionDate": "2026-12-04",
+      "versionDescription": "[Stable] security.ubuntu.com now 403s the openssl pool listing the love-ps4 runtime scrapes for libssl1.1, which failed the PS4 release job. The release job now downloads a pinned libssl1.1 .deb by name, checks its sha256 and hands it to make-pkg-plus.sh through PS4_PKGTOOL_OPENSSL_LIB.\n\n## Issues closed\n\n- ",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.9/gen1recomp%2B%2B-0.4.9-ios.ipa",
+      "size": 44819513,
       "versions": [
+        {
+          "version": "0.4.9",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.9/gen1recomp%2B%2B-0.4.9-ios.ipa",
+          "size": 44819513,
+          "localizedDescription": "[Stable] security.ubuntu.com now 403s the openssl pool listing the love-ps4 runtime scrapes for libssl1.1, which failed the PS4 release job. The release job now downloads a pinned libssl1.1 .deb by name, checks its sha256 and hands it to make-pkg-plus.sh through PS4_PKGTOOL_OPENSSL_LIB.\n\n## Issues closed\n\n- "
+        },
         {
           "version": "0.4.8",
           "date": "2026-11-17",
@@ -854,13 +861,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.80/gen1recomp%2B%2B-0.3.80-ios.ipa",
           "size": 56274201,
           "localizedDescription": "[Stable] Quick performant update gen 3\n\n## Contributors\n\n- @bryanthaboi\n"
-        },
-        {
-          "version": "0.3.79",
-          "date": "2026-10-11",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.79/gen1recomp%2B%2B-0.3.79-ios.ipa",
-          "size": 56273971,
-          "localizedDescription": "[Stable] Bazinga m9\n\n## Issues closed\n\n- #2862 (Crystal) Pok\u00e9mon gaining exp. in battle tower\n- #2863 (RBY, GSC) FLASH state not being saved\n- #2864 (Crystal) Missing SFX when closing options\n- #2865 Poison visual effect missing\n- #2866 Problem importing Fire Red\n- #2867 \"display\" refresh rate just sets fram"
         }
       ]
     },
