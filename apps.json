@@ -646,12 +646,19 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.9",
-      "versionDate": "2026-12-04",
-      "versionDescription": "[Stable] security.ubuntu.com now 403s the openssl pool listing the love-ps4 runtime scrapes for libssl1.1, which failed the PS4 release job. The release job now downloads a pinned libssl1.1 .deb by name, checks its sha256 and hands it to make-pkg-plus.sh through PS4_PKGTOOL_OPENSSL_LIB.\n\n## Issues closed\n\n- ",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.9/gen1recomp%2B%2B-0.4.9-ios.ipa",
-      "size": 44819513,
+      "version": "0.4.10",
+      "versionDate": "2026-12-07",
+      "versionDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3180 LeafGreen \u2194 FireRed: Union Room battle doesn\u2019t start, and exiting traps players behind the Pok\u00e9mon Center counter\n- #3183 Incorrect Trainer Appears music is being played on many trainer classes when they spot you\n\n## Contri",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp%2B%2B-0.4.10-ios.ipa",
+      "size": 44818970,
       "versions": [
+        {
+          "version": "0.4.10",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp%2B%2B-0.4.10-ios.ipa",
+          "size": 44818970,
+          "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3180 LeafGreen \u2194 FireRed: Union Room battle doesn\u2019t start, and exiting traps players behind the Pok\u00e9mon Center counter\n- #3183 Incorrect Trainer Appears music is being played on many trainer classes when they spot you\n\n## Contri"
+        },
         {
           "version": "0.4.9",
           "date": "2026-12-04",
@@ -854,13 +861,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.81/gen1recomp%2B%2B-0.3.81-ios.ipa",
           "size": 56304890,
           "localizedDescription": "[Stable] my flow state is getting fungshway'd\n\n## Issues closed\n\n- #2873 [Emerald] Loading save state during battle doesn't work properly\n- #2876 Ninja Boys and Hidden Trainers show\n- #2877 Pokenav menu broken\n- #2878 putting pokemon in box ui is broken\n- #2879 sadly the running against something or someone "
-        },
-        {
-          "version": "0.3.80",
-          "date": "2026-10-11",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.80/gen1recomp%2B%2B-0.3.80-ios.ipa",
-          "size": 56274201,
-          "localizedDescription": "[Stable] Quick performant update gen 3\n\n## Contributors\n\n- @bryanthaboi\n"
         }
       ]
     },
@@ -902,12 +902,19 @@
       "localizedDescription": "Nightly releases for ARMSX2.",
       "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX2/main/assets/icon.png",
       "tintColor": "D0021B",
-      "version": "nightly-20261205",
-      "versionDate": "2026-12-05",
+      "version": "nightly-20261208",
+      "versionDate": "2026-12-08",
       "versionDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261205/ARMSX2-nightly-20261205-5288308cc8-iOS-arm64.ipa",
-      "size": 41414625,
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
+      "size": 41423407,
       "versions": [
+        {
+          "version": "nightly-20261208",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
+          "size": 41423407,
+          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
+        },
         {
           "version": "nightly-20261205",
           "date": "2026-12-05",
@@ -941,13 +948,6 @@
           "date": "2026-11-25",
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261125/ARMSX2-nightly-20261125-d4fe08faeb-iOS-arm64.ipa",
           "size": 41389234,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
-        },
-        {
-          "version": "nightly-20261124",
-          "date": "2026-11-25",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261124/ARMSX2-nightly-20261124-61a4b2b2f6-iOS-arm64.ipa",
-          "size": 41101991,
           "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
         }
       ]
