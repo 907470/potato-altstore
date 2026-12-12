@@ -74,12 +74,19 @@
       "localizedDescription": "Stable releases for SunPad.",
       "iconURL": "https://avatars.githubusercontent.com/u/56282582?v=4",
       "tintColor": "4A90E2",
-      "version": "0.4.0",
-      "versionDate": "2026-11-28",
-      "versionDescription": "[Stable] Version 0.4.0, build 22, replaces SunPad's engine. The game now runs as the\nSuper Mario Sunshine decompilation compiled to native arm64 code, through\n[sms-pc-port](https://github.com/chasem-dev/sms-pc-port) by chasem-dev and\ncontributors, drawing through MoltenVK to Metal. The app around it is the s",
-      "downloadURL": "https://github.com/chrissotraidis/sunpad/releases/download/v0.4.0/SunPad-v0.4.0-ios-unsigned.ipa",
-      "size": 6010294,
+      "version": "0.4.1",
+      "versionDate": "2026-12-11",
+      "versionDescription": "[Stable] SunPad 0.4.1 (build 23) adds Nintendo Switch Online GameCube Bluetooth controller support and fixes a crash when disconnecting controllers on 0.4.0.\n\n## What changed\n\n- **NSO GameCube controllers over Bluetooth (#94, building on #83 by @pookee).** Pair and play with Nintendo Switch Online GameCube c",
+      "downloadURL": "https://github.com/chrissotraidis/sunpad/releases/download/v0.4.1/SunPad-v0.4.1-ios-unsigned.ipa",
+      "size": 6042636,
       "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/chrissotraidis/sunpad/releases/download/v0.4.1/SunPad-v0.4.1-ios-unsigned.ipa",
+          "size": 6042636,
+          "localizedDescription": "[Stable] SunPad 0.4.1 (build 23) adds Nintendo Switch Online GameCube Bluetooth controller support and fixes a crash when disconnecting controllers on 0.4.0.\n\n## What changed\n\n- **NSO GameCube controllers over Bluetooth (#94, building on #83 by @pookee).** Pair and play with Nintendo Switch Online GameCube c"
+        },
         {
           "version": "0.4.0",
           "date": "2026-11-28",
