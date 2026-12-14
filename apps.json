@@ -239,12 +239,19 @@
       "localizedDescription": "Stable releases for KartPad.",
       "iconURL": "https://avatars.githubusercontent.com/u/56282582?v=4",
       "tintColor": "4A90E2",
-      "version": "0.8.13",
-      "versionDate": "2026-11-28",
-      "versionDescription": "[Stable] KartPad 0.8.13 (build 279) fixes the Retro Rewind crash after a Grand Prix for players who use Retro Rewind in a language other than English, puts the speed settings into one **Speed** choice on Android, iPhone and iPad, decodes the menu movies natively so cup and course select keep up better on slo",
-      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.13/KartPad-v0.8.13-ios-for-padmint.ipa",
-      "size": 9462815,
+      "version": "0.8.14",
+      "versionDate": "2026-12-13",
+      "versionDescription": "[Stable] KartPad 0.8.14 (build 280) supports the official **Retro Rewind 6.14.0** update. It adds full profile transfers, HD textures, Retro Rewind asset mods and more control over graphics and speed.\n\n### Fixed\n\n- **Retro Rewind** now accepts and verifies the larger 6.14.0 pack. The new race code respects *",
+      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.14/KartPad-v0.8.14-ios-for-padmint.ipa",
+      "size": 9565089,
       "versions": [
+        {
+          "version": "0.8.14",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.14/KartPad-v0.8.14-ios-for-padmint.ipa",
+          "size": 9565089,
+          "localizedDescription": "[Stable] KartPad 0.8.14 (build 280) supports the official **Retro Rewind 6.14.0** update. It adds full profile transfers, HD textures, Retro Rewind asset mods and more control over graphics and speed.\n\n### Fixed\n\n- **Retro Rewind** now accepts and verifies the larger 6.14.0 pack. The new race code respects *"
+        },
         {
           "version": "0.8.13",
           "date": "2026-11-28",
@@ -451,29 +458,6 @@
       ]
     },
     {
-      "name": "KartPad (Pre-release)",
-      "bundleIdentifier": "com.chrissotraidis.kartpad.prerelease",
-      "developerName": "Community / GitHub",
-      "subtitle": "KartPad - Pre-release Build",
-      "localizedDescription": "Pre-release releases for KartPad.",
-      "iconURL": "https://avatars.githubusercontent.com/u/56282582?v=4",
-      "tintColor": "F5A623",
-      "version": "0.8.14",
-      "versionDate": "2026-12-13",
-      "versionDescription": "[Pre-release] KartPad 0.8.14 (build 280) supports the official **Retro Rewind 6.14.0** update. It adds full profile transfers, HD textures, Retro Rewind asset mods and more control over graphics and speed. This is a public prerelease for testing. The in-app updater and PadMint\u2019s default build still offer 0.8.13.\n",
-      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.14/KartPad-v0.8.14-ios-for-padmint.ipa",
-      "size": 9565089,
-      "versions": [
-        {
-          "version": "0.8.14",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.14/KartPad-v0.8.14-ios-for-padmint.ipa",
-          "size": 9565089,
-          "localizedDescription": "[Pre-release] KartPad 0.8.14 (build 280) supports the official **Retro Rewind 6.14.0** update. It adds full profile transfers, HD textures, Retro Rewind asset mods and more control over graphics and speed. This is a public prerelease for testing. The in-app updater and PadMint\u2019s default build still offer 0.8.13.\n"
-        }
-      ]
-    },
-    {
       "name": "BananaPad",
       "bundleIdentifier": "com.chrissotraidis.bananapad",
       "developerName": "Community / GitHub",
@@ -669,12 +653,19 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.11",
+      "version": "0.4.12",
       "versionDate": "2026-12-13",
-      "versionDescription": "[Stable] Performance enhancements all gens\n\n## Issues closed\n\n- #3192 [Gen3, Modding] Local Generated Cache Issues\n\n## Contributors\n\n- @bryanthaboi\n",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.11/gen1recomp%2B%2B-0.4.11-ios.ipa",
-      "size": 44825231,
+      "versionDescription": "[Stable] enhancement\n\n## Contributors\n\n- @bryanthaboi\n",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp%2B%2B-0.4.12-ios.ipa",
+      "size": 44826256,
       "versions": [
+        {
+          "version": "0.4.12",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp%2B%2B-0.4.12-ios.ipa",
+          "size": 44826256,
+          "localizedDescription": "[Stable] enhancement\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
         {
           "version": "0.4.11",
           "date": "2026-12-13",
@@ -877,13 +868,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.83/gen1recomp%2B%2B-0.3.83-ios.ipa",
           "size": 56309430,
           "localizedDescription": "[Stable] Keep em comin\n\n## Issues closed\n\n- #2889 Save screen not accurate\n- #2890 Poke Dude walking animation broken\n- #2891 Using Teachy TV doesn't have a fading animation\n- #2892 Teachy TV item random space\n- #2893 no old man throwing pokeball animation\n- #2894 old man instantly throws pokeball\n- #2895 is"
-        },
-        {
-          "version": "0.3.82",
-          "date": "2026-10-12",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.82/gen1recomp%2B%2B-0.3.82-ios.ipa",
-          "size": 56311752,
-          "localizedDescription": "[Stable] Cry cry cry (gen 3 ambient cries)\n\n## Contributors\n\n- @bryanthaboi\n"
         }
       ]
     },
@@ -925,12 +909,19 @@
       "localizedDescription": "Nightly releases for ARMSX2.",
       "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX2/main/assets/icon.png",
       "tintColor": "D0021B",
-      "version": "nightly-20261213",
-      "versionDate": "2026-12-13",
+      "version": "nightly-20261214",
+      "versionDate": "2026-12-14",
       "versionDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
-      "size": 42473967,
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
+      "size": 42483616,
       "versions": [
+        {
+          "version": "nightly-20261214",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
+          "size": 42483616,
+          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
+        },
         {
           "version": "nightly-20261213",
           "date": "2026-12-13",
@@ -971,13 +962,6 @@
           "date": "2026-12-02",
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261202/ARMSX2-nightly-20261202-b97f4f1e49-iOS-arm64.ipa",
           "size": 41401936,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
-        },
-        {
-          "version": "nightly-20261128",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261128/ARMSX2-nightly-20261128-c727c2d13c-iOS-arm64.ipa",
-          "size": 41401943,
           "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
         }
       ]
