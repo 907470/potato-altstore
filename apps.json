@@ -653,12 +653,19 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.12",
-      "versionDate": "2026-12-13",
-      "versionDescription": "[Stable] enhancement\n\n## Contributors\n\n- @bryanthaboi\n",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp%2B%2B-0.4.12-ios.ipa",
-      "size": 44826256,
+      "version": "0.4.13",
+      "versionDate": "2026-12-14",
+      "versionDescription": "[Stable] wtf why does it still say beta\n\n## Contributors\n\n- @bryanthaboi\n- @Nexhas28\n",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp%2B%2B-0.4.13-ios.ipa",
+      "size": 44831193,
       "versions": [
+        {
+          "version": "0.4.13",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp%2B%2B-0.4.13-ios.ipa",
+          "size": 44831193,
+          "localizedDescription": "[Stable] wtf why does it still say beta\n\n## Contributors\n\n- @bryanthaboi\n- @Nexhas28\n"
+        },
         {
           "version": "0.4.12",
           "date": "2026-12-13",
@@ -861,13 +868,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.84/gen1recomp%2B%2B-0.3.84-ios.ipa",
           "size": 56324224,
           "localizedDescription": "[Stable] bazinga nation runnin wild\n\n## Issues closed\n\n- #2897 Various Gen 3 sound effects lowers the music volume down\n- #2898 (Modding API + Trades) Gen1 copy of Gen2 species added through mod throws error when trying to trade between the two gens\n- #2899 Ditto appears to keep it's crit rate rather than ch"
-        },
-        {
-          "version": "0.3.83",
-          "date": "2026-10-12",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.83/gen1recomp%2B%2B-0.3.83-ios.ipa",
-          "size": 56309430,
-          "localizedDescription": "[Stable] Keep em comin\n\n## Issues closed\n\n- #2889 Save screen not accurate\n- #2890 Poke Dude walking animation broken\n- #2891 Using Teachy TV doesn't have a fading animation\n- #2892 Teachy TV item random space\n- #2893 no old man throwing pokeball animation\n- #2894 old man instantly throws pokeball\n- #2895 is"
         }
       ]
     },
