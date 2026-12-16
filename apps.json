@@ -539,12 +539,19 @@
       "localizedDescription": "Stable releases for Manic EMU.",
       "iconURL": "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "4A90E2",
-      "version": "2.0.2",
-      "versionDate": "2026-11-02",
-      "versionDescription": "[Stable] - Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallba",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-      "size": 293317769,
+      "version": "2.1.0",
+      "versionDate": "2026-12-16",
+      "versionDescription": "[Stable] - Added PS2 support\r\n  \u00b7 RetroAchievements\r\n  \u00b7 Advanced core settings\r\n  \u00b7 Online Cheat Codes, resolution, and Save States\r\n- Added PSV support\r\n  \u00b7 JIT support\r\n  \u00b7 Advanced core settings\r\n  \u00b7 Online Cheat Codes, patches, mods, and trophies\r\n- Integrated the PokeDaisy core\r\n  \u00b7 A creative, powerfu",
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+      "size": 326348407,
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+          "size": 326348407,
+          "localizedDescription": "[Stable] - Added PS2 support\r\n  \u00b7 RetroAchievements\r\n  \u00b7 Advanced core settings\r\n  \u00b7 Online Cheat Codes, resolution, and Save States\r\n- Added PSV support\r\n  \u00b7 JIT support\r\n  \u00b7 Advanced core settings\r\n  \u00b7 Online Cheat Codes, patches, mods, and trophies\r\n- Integrated the PokeDaisy core\r\n  \u00b7 A creative, powerfu"
+        },
         {
           "version": "2.0.2",
           "date": "2026-11-02",
