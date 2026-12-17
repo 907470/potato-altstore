@@ -660,12 +660,33 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.13",
-      "versionDate": "2026-12-14",
-      "versionDescription": "[Stable] wtf why does it still say beta\n\n## Contributors\n\n- @bryanthaboi\n- @Nexhas28\n",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp%2B%2B-0.4.13-ios.ipa",
-      "size": 44831193,
+      "version": "0.4.16",
+      "versionDate": "2026-12-16",
+      "versionDescription": "[Stable] actually featured\n\n## Contributors\n\n- @bryanthaboi\n",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp%2B%2B-0.4.16-ios.ipa",
+      "size": 44829675,
       "versions": [
+        {
+          "version": "0.4.16",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp%2B%2B-0.4.16-ios.ipa",
+          "size": 44829675,
+          "localizedDescription": "[Stable] actually featured\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
+        {
+          "version": "0.4.15",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.15/gen1recomp%2B%2B-0.4.15-ios.ipa",
+          "size": 44829402,
+          "localizedDescription": "[Stable] featured\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
+        {
+          "version": "0.4.14",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.14/gen1recomp%2B%2B-0.4.14-ios.ipa",
+          "size": 44829557,
+          "localizedDescription": "[Stable] smh @ belacmu\n\n## Issues closed\n\n- #1642 Gold mod translation do not work in some words\n- #3188 mod.fetch: no POST with a reply, and the User-Agent can't carry the mod's version\n- #3189 Yellow's partner species is hard-coded to PIKACHU, so a mod can't change the partner\n- #3190 Gen 3: wild catches n"
+        },
         {
           "version": "0.4.13",
           "date": "2026-12-14",
@@ -854,27 +875,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.87/gen1recomp%2B%2B-0.3.87-ios.ipa",
           "size": 56337258,
           "localizedDescription": "[Stable] +++ goober boulder bug patched out\n\n## Issues closed\n\n- #2982 Improve Fractional Scaling Support in Windows\n- #2983 Pacifidlog Town log bridges not reacting to player (Ruby and Sapphire)\n\n## Contributors\n\n- @bryanthaboi\n"
-        },
-        {
-          "version": "0.3.86",
-          "date": "2026-10-14",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.86/gen1recomp%2B%2B-0.3.86-ios.ipa",
-          "size": 56341503,
-          "localizedDescription": "[Stable] hella bs /s\n\n## Issues closed\n\n- #2917 Roamer area location doesn't initialize in emerald\n- #2918 Mods can't add fly towns\n- #2920 Curse uses Ghost Animation for non-ghost types\n- #2921 The NPCs in Sootopolis who ask for Lotad and Seedot are not recognizing the respective Pok\u00e9mon to measure their si"
-        },
-        {
-          "version": "0.3.85",
-          "date": "2026-10-12",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.85/gen1recomp%2B%2B-0.3.85-ios.ipa",
-          "size": 56323592,
-          "localizedDescription": "[Stable] Gazoontite ?\n\n## Issues closed\n\n- #2907 Character sprite on Trainer Card incorrect\n- #2909 Inaccurate location banner\n- #2911 Awkward silence in cutscenes\n- #2913 Savestates can be used to bypass guy that stops you from going to left\n\n## Contributors\n\n- @bryanthaboi\n"
-        },
-        {
-          "version": "0.3.84",
-          "date": "2026-10-12",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.84/gen1recomp%2B%2B-0.3.84-ios.ipa",
-          "size": 56324224,
-          "localizedDescription": "[Stable] bazinga nation runnin wild\n\n## Issues closed\n\n- #2897 Various Gen 3 sound effects lowers the music volume down\n- #2898 (Modding API + Trades) Gen1 copy of Gen2 species added through mod throws error when trying to trade between the two gens\n- #2899 Ditto appears to keep it's crit rate rather than ch"
         }
       ]
     },
