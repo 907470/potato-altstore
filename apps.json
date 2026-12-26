@@ -239,12 +239,19 @@
       "localizedDescription": "Stable releases for KartPad.",
       "iconURL": "https://avatars.githubusercontent.com/u/56282582?v=4",
       "tintColor": "4A90E2",
-      "version": "0.8.15",
-      "versionDate": "2026-12-18",
-      "versionDescription": "[Stable] KartPad **0.8.15 (build 281)** updates Retro Rewind to **6.14.3**, fixes 120 FPS cold-relaunch persistence on iPhone/iPad and Android, fixes Android audio dropouts after backgrounding and resuming, wires the physical right stick into Classic Controller for Retro Rewind practice mode, fixes Retro Rew",
-      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.15/KartPad-v0.8.15-ios-for-padmint.ipa",
-      "size": 9576766,
+      "version": "0.8.16",
+      "versionDate": "2026-12-25",
+      "versionDescription": "[Stable] KartPad **0.8.16 (build 282)** is a speed and stability release. It fixes the Android slowdowns reported after 0.8.14 and 0.8.15 (`#638`, `#637`, `#566`), a texture-cache bug in Classic graphics on every platform, crashes when an online server drops the connection, and stretching when you switch bet",
+      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.16/KartPad-v0.8.16-ios-for-padmint.ipa",
+      "size": 9633086,
       "versions": [
+        {
+          "version": "0.8.16",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.16/KartPad-v0.8.16-ios-for-padmint.ipa",
+          "size": 9633086,
+          "localizedDescription": "[Stable] KartPad **0.8.16 (build 282)** is a speed and stability release. It fixes the Android slowdowns reported after 0.8.14 and 0.8.15 (`#638`, `#637`, `#566`), a texture-cache bug in Classic graphics on every platform, crashes when an online server drops the connection, and stretching when you switch bet"
+        },
         {
           "version": "0.8.15",
           "date": "2026-12-18",
@@ -447,13 +454,6 @@
           "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.7.3/KartPad-v0.7.3-ios-unsigned.ipa",
           "size": 8633284,
           "localizedDescription": "[Stable] KartPad 0.7.3 for Android and iPhone/iPad. **Your game pack keeps working**: this update needs no new pack.\n\nThe apps below contain no game code: you make the game part yourself with [PadMint](https://github.com/chrissotraidis/padmint) from your own Mario Kart Wii disc. Nothing from your disc is upl"
-        },
-        {
-          "version": "0.7.2",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.7.2/KartPad-v0.7.2-ios-unsigned.ipa",
-          "size": 8633285,
-          "localizedDescription": "[Stable] KartPad 0.7.2 for Android and iPhone/iPad. **Your game pack keeps working**: this update needs no new pack.\n\nThe apps below contain no game code: you make the game part yourself with [PadMint](https://github.com/chrissotraidis/padmint), on your own Windows, Mac or Linux computer, from your own Mario"
         }
       ]
     },
@@ -941,13 +941,6 @@
           "date": "2026-12-13",
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
           "size": 42473967,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
-        },
-        {
-          "version": "nightly-20261212",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261212/ARMSX2-nightly-20261212-3587306ea1-iOS-arm64.ipa",
-          "size": 42357603,
           "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
         }
       ]
