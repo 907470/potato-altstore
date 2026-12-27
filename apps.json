@@ -935,13 +935,6 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
           "size": 42483616,
           "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
-        },
-        {
-          "version": "nightly-20261213",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
-          "size": 42473967,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
         }
       ]
     }
