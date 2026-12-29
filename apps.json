@@ -239,12 +239,19 @@
       "localizedDescription": "Stable releases for KartPad.",
       "iconURL": "https://avatars.githubusercontent.com/u/56282582?v=4",
       "tintColor": "4A90E2",
-      "version": "0.8.16",
-      "versionDate": "2026-12-25",
-      "versionDescription": "[Stable] KartPad **0.8.16 (build 282)** is a speed and stability release. It fixes the Android slowdowns reported after 0.8.14 and 0.8.15 (`#638`, `#637`, `#566`), a texture-cache bug in Classic graphics on every platform, crashes when an online server drops the connection, and stretching when you switch bet",
-      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.16/KartPad-v0.8.16-ios-for-padmint.ipa",
-      "size": 9633086,
+      "version": "0.8.17",
+      "versionDate": "2026-12-28",
+      "versionDescription": "[Stable] KartPad **0.8.17 (build 283)** is an online Retro Rewind compatibility hotfix. Following Retro Rewind's 27 December server maintenance, Retro WFC updated its signed network payload (`28,992` -> `30,720` bytes) so QR2 heartbeats attach the GPCM login ticket (`wwfc_lt`). KartPad 0.8.16 still compiled ",
+      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-ios-for-padmint.ipa",
+      "size": 9633092,
       "versions": [
+        {
+          "version": "0.8.17",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-ios-for-padmint.ipa",
+          "size": 9633092,
+          "localizedDescription": "[Stable] KartPad **0.8.17 (build 283)** is an online Retro Rewind compatibility hotfix. Following Retro Rewind's 27 December server maintenance, Retro WFC updated its signed network payload (`28,992` -> `30,720` bytes) so QR2 heartbeats attach the GPCM login ticket (`wwfc_lt`). KartPad 0.8.16 still compiled "
+        },
         {
           "version": "0.8.16",
           "date": "2026-12-25",
@@ -447,13 +454,6 @@
           "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.7.4/KartPad-v0.7.4-ios-unsigned.ipa",
           "size": 8635033,
           "localizedDescription": "[Stable] KartPad 0.7.4 for Android and iPhone/iPad. **Your game pack keeps working**: this update needs no new pack.\n\nThe apps below contain no game code: you make the game part yourself with [PadMint](https://github.com/chrissotraidis/padmint) from your own Mario Kart Wii disc. Nothing from your disc is upl"
-        },
-        {
-          "version": "0.7.3",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.7.3/KartPad-v0.7.3-ios-unsigned.ipa",
-          "size": 8633284,
-          "localizedDescription": "[Stable] KartPad 0.7.3 for Android and iPhone/iPad. **Your game pack keeps working**: this update needs no new pack.\n\nThe apps below contain no game code: you make the game part yourself with [PadMint](https://github.com/chrissotraidis/padmint) from your own Mario Kart Wii disc. Nothing from your disc is upl"
         }
       ]
     },
@@ -660,12 +660,19 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.20",
-      "versionDate": "2026-12-21",
-      "versionDescription": "[Stable] Wide and tall views show no seam in the Rayquaza, Kyogre and Groudon transition backdrops.\n\n## Contributors\n\n- @bryanthaboi\n",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp%2B%2B-0.4.20-ios.ipa",
-      "size": 44833468,
+      "version": "0.4.21",
+      "versionDate": "2026-12-28",
+      "versionDescription": "[Stable] bug deez\n\n## Issues closed\n\n- #3213 FixedStep frame-time rounding causes simulation time drift under uneven frame pacing\n- #3216 bug: Can't open mods tab\n- #3220 learn new attack is cut off\n- #3221 Missing Transitions and Sound Effects and Fainted Pokemon Sprite clipping.\n- #3222 Can't import game c",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp%2B%2B-0.4.21-ios.ipa",
+      "size": 44841682,
       "versions": [
+        {
+          "version": "0.4.21",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp%2B%2B-0.4.21-ios.ipa",
+          "size": 44841682,
+          "localizedDescription": "[Stable] bug deez\n\n## Issues closed\n\n- #3213 FixedStep frame-time rounding causes simulation time drift under uneven frame pacing\n- #3216 bug: Can't open mods tab\n- #3220 learn new attack is cut off\n- #3221 Missing Transitions and Sound Effects and Fainted Pokemon Sprite clipping.\n- #3222 Can't import game c"
+        },
         {
           "version": "0.4.20",
           "date": "2026-12-21",
@@ -868,13 +875,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.92/gen1recomp%2B%2B-0.3.92-ios.ipa",
           "size": 44589605,
           "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #2988 Fractional Scaling Support (Gen-2)\n- #3011 Mods can't register Gold scripts (map_scripts is off on Gen 2)\n- #3013 Gen2: a species a mod registers technically doesn't show in the Pok\u00e9dex\n- #3016 Crash during any battle\n- #30"
-        },
-        {
-          "version": "0.3.91",
-          "date": "2026-10-19",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.91/gen1recomp%2B%2B-0.3.91-ios.ipa",
-          "size": 44586417,
-          "localizedDescription": "[Stable] Ui fix specifically for ui mods \n\n## Contributors\n\n- @bryanthaboi\n"
         }
       ]
     },
@@ -927,13 +927,6 @@
           "date": "2026-12-20",
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
           "size": 43185569,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
-        },
-        {
-          "version": "nightly-20261214",
-          "date": "2026-12-14",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
-          "size": 42483616,
           "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
         }
       ]
