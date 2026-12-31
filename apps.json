@@ -660,12 +660,82 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.21",
-      "versionDate": "2026-12-28",
-      "versionDescription": "[Stable] bug deez\n\n## Issues closed\n\n- #3213 FixedStep frame-time rounding causes simulation time drift under uneven frame pacing\n- #3216 bug: Can't open mods tab\n- #3220 learn new attack is cut off\n- #3221 Missing Transitions and Sound Effects and Fainted Pokemon Sprite clipping.\n- #3222 Can't import game c",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp%2B%2B-0.4.21-ios.ipa",
-      "size": 44841682,
+      "version": "0.4.31",
+      "versionDate": "2026-12-31",
+      "versionDescription": "[Stable] wooblefest 2k is because wooble was born in the year 2000\n\n## Contributors\n\n- @bryanthaboi\n- @poooooby\n",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp%2B%2B-0.4.31-ios.ipa",
+      "size": 48285109,
       "versions": [
+        {
+          "version": "0.4.31",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp%2B%2B-0.4.31-ios.ipa",
+          "size": 48285109,
+          "localizedDescription": "[Stable] wooblefest 2k is because wooble was born in the year 2000\n\n## Contributors\n\n- @bryanthaboi\n- @poooooby\n"
+        },
+        {
+          "version": "0.4.30",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.30/gen1recomp%2B%2B-0.4.30-ios.ipa",
+          "size": 48276519,
+          "localizedDescription": "[Stable] wooblefest\n\n## Contributors\n\n- @bryanthaboi\n- @poooooby\n"
+        },
+        {
+          "version": "0.4.29",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.29/gen1recomp%2B%2B-0.4.29-ios.ipa",
+          "size": 48272214,
+          "localizedDescription": "[Stable] - The Black and White title menu has EXIT GAME, which was missing.\n- NINTENDO WFC SETTINGS and MIC TEST are gone from that menu, since they did nothing.\n- In HeartGold and SoulSilver, B no longer sends you back to the title screen when you choose a boy or a girl.\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
+        {
+          "version": "0.4.28",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.28/gen1recomp%2B%2B-0.4.28-ios.ipa",
+          "size": 48273010,
+          "localizedDescription": "[Stable] - Custom carts work for HeartGold, SoulSilver, Black and White.\n- ID Sync works for them too, so your name and ID can match across your saves.\n- Both buttons sit under the cartridge in the launcher, like in the older games. Mods and Settings are still at the top of the launcher.\n- The note about unf"
+        },
+        {
+          "version": "0.4.27",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.27/gen1recomp%2B%2B-0.4.27-ios.ipa",
+          "size": 48270377,
+          "localizedDescription": "[Stable] - SoulSilver, Black and White are in the launcher, next to HeartGold. All four DS games are in BETA.\n- To play them, import a clean, untrimmed .nds file in English:\n  - HeartGold: US version, 128 MiB\n  - SoulSilver: US or European version, 128 MiB\n  - Black and White: the USA/Europe version, 256 MiB"
+        },
+        {
+          "version": "0.4.26",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.26/gen1recomp%2B%2B-0.4.26-ios.ipa",
+          "size": 48265518,
+          "localizedDescription": "[Stable] - HeartGold, SoulSilver, Black and White show the touch screen on the second display of Android handhelds that have two screens. You can touch it there, and the map fills the main display.\n- HeartGold and SoulSilver turn on Dual by themselves on those handhelds. Pick Single under Screens in the opti"
+        },
+        {
+          "version": "0.4.25",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.25/gen1recomp%2B%2B-0.4.25-ios.ipa",
+          "size": 48263281,
+          "localizedDescription": "[Stable] - HeartGold, SoulSilver, Black and White fill the whole screen with the map instead of showing bars around it.\n- With both DS screens on, phones get their own layouts: side by side when held sideways, and the touch screen along the bottom when upright.\n- With Tilt on, you, other people and items sho"
+        },
+        {
+          "version": "0.4.24",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.24/gen1recomp%2B%2B-0.4.24-ios.ipa",
+          "size": 48249083,
+          "localizedDescription": "[Stable] Fixes intro crash on iOS, and default zoom bug.\n\n- HeartGold's intro and the Black and White overworld no longer crash on iPhones.\n- HeartGold, SoulSilver, Black and White keep their own zoom, so another game's setting no longer starts them zoomed out.\n- HeartGold and SoulSilver play an item's jingl"
+        },
+        {
+          "version": "0.4.23",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.23/gen1recomp%2B%2B-0.4.23-ios.ipa",
+          "size": 48238892,
+          "localizedDescription": "[Stable] In-app updates work again from 0.4.21 and older.\n\nIf you installed 0.4.22 by hand, download this version one more time. Updates after this one install in the app.\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
+        {
+          "version": "0.4.22",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.22/gen1recomp%2B%2B-0.4.22-ios.ipa",
+          "size": 48238088,
+          "localizedDescription": "[Stable] <!-- claude-projects-attribution: {\"github_login\":\"bryanthaboi\"} -->\r\nHo-oh-py New Year\r\n\r\nCo-authored-by: @Nexhas28\r\n## Contributors\r\n\r\n- @AverageConsumer\r\n- @belacmu\r\n- @bryanthaboi\r\n- @Nexhas28\r\n- @Xarishark\r\n"
+        },
         {
           "version": "0.4.21",
           "date": "2026-12-28",
@@ -805,76 +875,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.2/gen1recomp%2B%2B-0.4.2-ios.ipa",
           "size": 44739710,
           "localizedDescription": "[Stable] fox me silly\n\n## Contributors\n\n- @AverageConsumer\n- @bryanthaboi\n- @Nexhas28\n"
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-11-06",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.1/gen1recomp%2B%2B-0.4.1-ios.ipa",
-          "size": 44734536,
-          "localizedDescription": "[Stable] squashed some shiz tyvm iykyk\n\n## Issues closed\n\n- #3099 Patch notes aren't working on switch\n- #3112 cartridge failing checksum prevening save exports???\n- #3113 Keep Update button Visible without scroll\n- #3116 bunch of emerald bugs, missing text and battle freeze\n- #3117 Poke flute gen 3 not work"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-11-02",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.0/gen1recomp%2B%2B-0.4.0-ios.ipa",
-          "size": 44727368,
-          "localizedDescription": "[Stable] bugs and some switch stuff\n\n## Issues closed\n\n- #3083 Whitescreen on Trendy Phrase/Gabbys Interview screen\n- #3088 Scrolling issues on iOS\n- #3089 Missing phone jingle\n- #3090 Gen2 Bug-Catching Contest ignores the encounters registry\n- #3091 Gold: script.command's ctx.mapId is never the map label\n- "
-        },
-        {
-          "version": "0.3.99",
-          "date": "2026-10-31",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.99/gen1recomp%2B%2B-0.3.99-ios.ipa",
-          "size": 44722207,
-          "localizedDescription": "[Stable] JdsjziziakakLLl\n\n## Contributors\n\n- @bryanthaboi\n"
-        },
-        {
-          "version": "0.3.98",
-          "date": "2026-10-29",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.98/gen1recomp%2B%2B-0.3.98-ios.ipa",
-          "size": 44721717,
-          "localizedDescription": "[Stable] squash deez\n\n## Issues closed\n\n- #3066 Trainer gender bug? (Sapphire)\n- #3069 Can't move items in bag in Gen 3 (Emerald, FRLG)\n- #3071 Jessie james sprites are not colored with advanced colors (OVERWORLD)\n- #3073 some attack moves like SMOG, bug the color pallete in battle while its attacking (ADVAN"
-        },
-        {
-          "version": "0.3.97",
-          "date": "2026-10-26",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.97/gen1recomp%2B%2B-0.3.97-ios.ipa",
-          "size": 44714538,
-          "localizedDescription": "[Stable] \u2026 CLOSES #3059, CLOSES #3061, CLOSES #3062\n\n## Issues closed\n\n- #3048 emerald data gets imported twice on portable installation\n- #3049 (Modding API v3) battleScaleBack causes error in gen2 games\n- #3055 mod.datasets:open(\"crystal\") rejects Crystal's pokemon data over its tutorMoves table\n- #3057 Mo"
-        },
-        {
-          "version": "0.3.96",
-          "date": "2026-10-23",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.96/gen1recomp%2B%2B-0.3.96-ios.ipa",
-          "size": 44711034,
-          "localizedDescription": "[Stable] honestly RIP zaboomafoo we will never forget u\n\n## Issues closed\n\n- #3036 Gen2: a mod can't add a phone contact\n- #3037 Mods can't change Gen2 shops (no registry for data.gen2Marts)\n- #3038 Gen 2: new species and items get no script number (index capped at 255, never assigned)\n- #3040 FRLG: Hoenn sp"
-        },
-        {
-          "version": "0.3.95",
-          "date": "2026-10-21",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.95/gen1recomp%2B%2B-0.3.95-ios.ipa",
-          "size": 44713427,
-          "localizedDescription": "[Stable] Mod Mon index cap \ud83e\udde2\n\n## Contributors\n\n- @bryanthaboi\n"
-        },
-        {
-          "version": "0.3.94",
-          "date": "2026-10-21",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.94/gen1recomp%2B%2B-0.3.94-ios.ipa",
-          "size": 44708049,
-          "localizedDescription": "[Stable] Shiny api gen 3\n\n## Contributors\n\n- @bryanthaboi\n"
-        },
-        {
-          "version": "0.3.93",
-          "date": "2026-10-20",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.93/gen1recomp%2B%2B-0.3.93-ios.ipa",
-          "size": 44712138,
-          "localizedDescription": "[Stable] major mod api update\r\n\r\nCo-authored-by: Nexhas28 <45065431+Nexhas28@users.noreply.github.com>\n\n## Contributors\n\n- @bryanthaboi\n- @Nexhas28\n"
-        },
-        {
-          "version": "0.3.92",
-          "date": "2026-10-20",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.92/gen1recomp%2B%2B-0.3.92-ios.ipa",
-          "size": 44589605,
-          "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #2988 Fractional Scaling Support (Gen-2)\n- #3011 Mods can't register Gold scripts (map_scripts is off on Gen 2)\n- #3013 Gen2: a species a mod registers technically doesn't show in the Pok\u00e9dex\n- #3016 Crash during any battle\n- #30"
         }
       ]
     },
@@ -905,29 +905,6 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.0/ARMSX2-iOS-2.6.0.ipa",
           "size": 39142823,
           "localizedDescription": "[Stable] This one is big. The whole app works with a controller now, and save states were rebuilt around auto-save and Undo. Shaders and texture packs are new on iOS. Everything below is compared with 2.5.2.\r\n\r\niOS 17.4 or newer is required now.\r\n\r\n## New\r\n\r\n**Controller support across the whole app** (@heny"
-        }
-      ]
-    },
-    {
-      "name": "ARMSX2 (Nightly)",
-      "bundleIdentifier": "com.armsx2.emu.nightly",
-      "developerName": "Community / GitHub",
-      "subtitle": "ARMSX2 - Nightly Build",
-      "localizedDescription": "Nightly releases for ARMSX2.",
-      "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX2/main/assets/icon.png",
-      "tintColor": "D0021B",
-      "version": "nightly-20261220",
-      "versionDate": "2026-12-20",
-      "versionDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
-      "size": 43185569,
-      "versions": [
-        {
-          "version": "nightly-20261220",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
-          "size": 43185569,
-          "localizedDescription": "[Nightly] Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K p"
         }
       ]
     }
