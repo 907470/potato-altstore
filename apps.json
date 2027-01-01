@@ -539,12 +539,19 @@
       "localizedDescription": "Stable releases for Manic EMU.",
       "iconURL": "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "4A90E2",
-      "version": "2.1.0",
-      "versionDate": "2026-12-16",
-      "versionDescription": "[Stable] - Added PS2 support\r\n  \u00b7 RetroAchievements\r\n  \u00b7 Advanced core settings\r\n  \u00b7 Online Cheat Codes, resolution, and Save States\r\n- Added PSV support\r\n  \u00b7 JIT support\r\n  \u00b7 Advanced core settings\r\n  \u00b7 Online Cheat Codes, patches, mods, and trophies\r\n- Integrated the PokeDaisy core\r\n  \u00b7 A creative, powerfu",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-      "size": 326348407,
+      "version": "2.1.1",
+      "versionDate": "2027-01-01",
+      "versionDescription": "[Stable] New MeloCafe core: Wii U on iPhone, iPad, Apple TV\r\n- WUA, WUD, WUX, WUHB, RPX\r\n- Faster interpreter: instruction fusion, caching, multithreading\r\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\r\n- New Wii U skins: dual screen in portrait, single in landsca",
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+      "size": 354438899,
       "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "localizedDescription": "[Stable] New MeloCafe core: Wii U on iPhone, iPad, Apple TV\r\n- WUA, WUD, WUX, WUHB, RPX\r\n- Faster interpreter: instruction fusion, caching, multithreading\r\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\r\n- New Wii U skins: dual screen in portrait, single in landsca"
+        },
         {
           "version": "2.1.0",
           "date": "2026-12-16",
@@ -660,12 +667,40 @@
       "localizedDescription": "Stable releases for Gen1Recomp.",
       "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f0cf.png",
       "tintColor": "4A90E2",
-      "version": "0.4.31",
+      "version": "0.4.35",
       "versionDate": "2026-12-31",
-      "versionDescription": "[Stable] wooblefest 2k is because wooble was born in the year 2000\n\n## Contributors\n\n- @bryanthaboi\n- @poooooby\n",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp%2B%2B-0.4.31-ios.ipa",
-      "size": 48285109,
+      "versionDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3274 pokemon center colliders\n\n## Contributors\n\n- @bryanthaboi\n",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp%2B%2B-0.4.35-ios.ipa",
+      "size": 48299684,
       "versions": [
+        {
+          "version": "0.4.35",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp%2B%2B-0.4.35-ios.ipa",
+          "size": 48299684,
+          "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3274 pokemon center colliders\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
+        {
+          "version": "0.4.34",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.34/gen1recomp%2B%2B-0.4.34-ios.ipa",
+          "size": 48298277,
+          "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3267 Pokemon Sprites errors GTS and chain encounters\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
+        {
+          "version": "0.4.33",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.33/gen1recomp%2B%2B-0.4.33-ios.ipa",
+          "size": 48298101,
+          "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3245 HeartGold: using Fly crashes the game (Scene.lua:613, attempt to call method 'camera')\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
+        {
+          "version": "0.4.32",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.32/gen1recomp%2B%2B-0.4.32-ios.ipa",
+          "size": 48287314,
+          "localizedDescription": "[Stable] mods list smooth as eggs\n\n## Contributors\n\n- @bryanthaboi\n"
+        },
         {
           "version": "0.4.31",
           "date": "2026-12-31",
@@ -734,7 +769,7 @@
           "date": "2026-12-30",
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.22/gen1recomp%2B%2B-0.4.22-ios.ipa",
           "size": 48238088,
-          "localizedDescription": "[Stable] <!-- claude-projects-attribution: {\"github_login\":\"bryanthaboi\"} -->\r\nHo-oh-py New Year\r\n\r\nCo-authored-by: @Nexhas28\r\n## Contributors\r\n\r\n- @AverageConsumer\r\n- @belacmu\r\n- @bryanthaboi\r\n- @Nexhas28\r\n- @Xarishark\r\n"
+          "localizedDescription": "[Stable] Ho-oh-py New Year\r\n\r\nCo-authored-by: @Nexhas28\r\n## Contributors\r\n\r\n- @AverageConsumer\r\n- @belacmu\r\n- @bryanthaboi\r\n- @Nexhas28\r\n- @Xarishark\r\n"
         },
         {
           "version": "0.4.21",
@@ -847,34 +882,6 @@
           "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.6/gen1recomp%2B%2B-0.4.6-ios.ipa",
           "size": 44804672,
           "localizedDescription": "[Stable] ripped out hand typed rom text and fallbacks, fixed crystal engine flags, odd egg ids, frlg mail, quest log, link names and transitions\n\n## Contributors\n\n- @bryanthaboi\n"
-        },
-        {
-          "version": "0.4.5",
-          "date": "2026-11-14",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.5/gen1recomp%2B%2B-0.4.5-ios.ipa",
-          "size": 44742127,
-          "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3138 Battle Bag in Battle Pyramid doesn't work in Battle\n- #3139 when using a controller and navigating though menus and such, sometimes when navigating through them, one dpad click or joystick move move through two options inst"
-        },
-        {
-          "version": "0.4.4",
-          "date": "2026-11-12",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.4/gen1recomp%2B%2B-0.4.4-ios.ipa",
-          "size": 44750328,
-          "localizedDescription": "[Stable] Bingo\n\n## Issues closed\n\n- #3132 [GB audio] Emulation bugs\n- #3133 A nickname on a trainer.party row shows in Gold, Silver and Crystal but is dropped in Red, Blue, Yellow and the Gen 3 games\n- #3134 Opponent held items fail\n\n## Contributors\n\n- @bryanthaboi\n- @Nexhas28\n"
-        },
-        {
-          "version": "0.4.3",
-          "date": "2026-11-11",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.3/gen1recomp%2B%2B-0.4.3-ios.ipa",
-          "size": 44747096,
-          "localizedDescription": "[Stable] Download the right version for your device below.\n\n## Issues closed\n\n- #3121 Mod API 3 returns broken mon with fieldmove.eligibility\n- #3122 Gen 3: a mod can't change which metatiles a map shows\n- #3124 [Red/Android/0.4.1] Professor Oak missing after Champion\n- #3126 Quest Log recap doesn\u2019t draw the"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-11-08",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.2/gen1recomp%2B%2B-0.4.2-ios.ipa",
-          "size": 44739710,
-          "localizedDescription": "[Stable] fox me silly\n\n## Contributors\n\n- @AverageConsumer\n- @bryanthaboi\n- @Nexhas28\n"
         }
       ]
     },
