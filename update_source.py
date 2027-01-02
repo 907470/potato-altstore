@@ -87,14 +87,19 @@ RELEASE_HISTORY = {
 }
 
 def fetch_json(url):
-    headers = {'User-Agent': 'Mozilla/5.0'}
+    headers = {'User-Agent': f'{REPO_NAME}/1.0 (+https://github.com/{USERNAME}/{REPO_NAME})'}
     token = os.environ.get("GITHUB_TOKEN")
     if token and "api.github.com" in url:
         headers['Authorization'] = f'Bearer {token}'
 
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req) as response:
-        return json.loads(response.read().decode('utf-8'))
+        text = response.read().decode('utf-8-sig')
+    try:
+        return json.loads(text, strict=False)
+    except json.JSONDecodeError:
+        # Some hand-edited feeds leave a comma before a closing bracket
+        return json.loads(re.sub(r",(\s*[\]}])", r"\1", text), strict=False)
 
 def find_app_icon(base_name, repo_api_url, releases):
     # 1. Check override table first
