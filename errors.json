@@ -1,18 +1,6 @@
 {
-  "failed_count": 12,
+  "failed_count": 9,
   "failed_apps": [
-    {
-      "name": "provenance",
-      "url": "https://provenance-emu.com/apps.json",
-      "reason": "HTTP Error 403: Forbidden",
-      "keptPreviousEntries": 4
-    },
-    {
-      "name": "epic",
-      "url": "https://raw.githubusercontent.com/ChuteSpyro/EpicGamesIPA/refs/heads/main/UnofficialEpicGamesIPASource.json",
-      "reason": "Illegal trailing comma before end of array: line 10 column 32 (char 404)",
-      "keptPreviousEntries": 3
-    },
     {
       "name": "SpaghettiPad",
       "url": "https://api.github.com/repos/chrissotraidis/spaghettipad/releases",
@@ -65,12 +53,6 @@
       "name": "BrawlerPad",
       "url": "https://api.github.com/repos/chrissotraidis/brawlerpad/releases",
       "reason": "Releases found, but none contained a matching .ipa file asset.",
-      "keptPreviousEntries": 0
-    },
-    {
-      "name": "MeloNX",
-      "url": "https://git.ryujinx.app/api/v1/repos/projects/MeloNX/releases",
-      "reason": "Expecting value: line 1 column 1 (char 0)",
       "keptPreviousEntries": 0
     }
   ]
