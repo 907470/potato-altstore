@@ -66,8 +66,20 @@
       "size": 35403538
     },
     {
-      "versionDescription": "YTMusicUltimate 9.51.1 | YTMusic 2.4.1 | YTMusicUltimate_9.51.1_2.4.1",
+      "name": "YTMusicUltimate",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "dayanch96",
+      "subtitle": "YTMusicUltimate",
+      "category": "music",
       "version": "9.51.1",
+      "versionDate": "2026-12-19T23:26:34Z",
+      "versionDescription": "YTMusicUltimate 9.51.1 | YTMusic 2.4.1 | YTMusicUltimate_9.51.1_2.4.1",
+      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa55/YTMusicUltimate_9.51.1_2.4.1.ipa",
+      "size": 110210824,
+      "localizedDescription": "YTMusicUltimate 9.51.1 | YTMusic 2.4.1 | YTMusicUltimate_9.51.1_2.4.1",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTubeMusic.png",
+      "tintColor": "FF0000",
+      "screenshotURLs": [],
       "appPermissions": {
         "entitlements": [
           "aps-environment",
@@ -82,33 +94,21 @@
           "get-task-allow"
         ],
         "privacy": {
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
           "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
           "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
         }
       },
-      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa55/YTMusicUltimate_9.51.1_2.4.1.ipa",
       "versions": [
         {
           "version": "9.51.1",
+          "date": "2026-12-19T23:26:34Z",
+          "localizedDescription": "YTMusicUltimate 9.51.1 | YTMusic 2.4.1 | YTMusicUltimate_9.51.1_2.4.1",
           "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa55/YTMusicUltimate_9.51.1_2.4.1.ipa",
           "size": 110210824,
-          "minOSVersion": "17.0",
-          "date": "2026-12-19T23:26:34Z",
-          "localizedDescription": "YTMusicUltimate 9.51.1 | YTMusic 2.4.1 | YTMusicUltimate_9.51.1_2.4.1"
+          "minOSVersion": "17.0"
         }
       ],
-      "size": 110210824,
-      "localizedDescription": "YTMusicUltimate 9.51.1 | YTMusic 2.4.1 | YTMusicUltimate_9.51.1_2.4.1",
-      "tintColor": "FF0000",
-      "developerName": "dayanch96",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "name": "YTMusicUltimate",
-      "category": "music",
-      "screenshotURLs": [],
-      "versionDate": "2026-12-19T23:26:34Z",
-      "subtitle": "YTMusicUltimate",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTubeMusic.png",
       "potatoSource": "ytm"
     }
   ],

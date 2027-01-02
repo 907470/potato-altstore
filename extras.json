@@ -83,32 +83,20 @@
       "size": 5945305
     },
     {
-      "subtitle": "The best enhancer for YouTube Music on iOS",
-      "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytmu_9.11.2.ipa",
-      "iconURL": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/icon.png",
-      "versionDate": "2026-03-19T10:30:00+03:00",
-      "versions": [
-        {
-          "minOSVersion": "16.0",
-          "date": "2026-03-19T10:30:00+03:00",
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytmu_9.11.2.ipa",
-          "localizedDescription": "YouTube Music Ultimate v2.4.1\n\n- Fixes login issues\n- Adds cairo-style downloading icon",
-          "version": "9.11.2",
-          "size": 93340497
-        },
-        {
-          "minOSVersion": "14.0",
-          "date": "2026-03-19T10:30:00+03:00",
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytmu_7.02.2.ipa",
-          "localizedDescription": "YouTube Music Ultimate v2.4.1\n\n- Fixes login issues\n- Adds cairo-style downloading icon",
-          "version": "7.02.2",
-          "size": 64082453
-        }
-      ],
       "name": "YouTube Music Ultimate (iOS16+)",
-      "size": 93340497,
-      "version": "9.11.2",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "dvntm",
+      "subtitle": "The best enhancer for YouTube Music on iOS",
+      "localizedDescription": "Features:\n- Download audios, cover images\n- Remove ads\n- Background playback\n- Interface customization: Remove tabs or other elements, enable OLED mode\n- Player settings: Modify player elements, default playback mode\n- Built-in SponsorBlock\n- And much, much more\n\nYouTube Music Ultimate preferences can be found under YouTube Music settings",
+      "iconURL": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/icon.png",
+      "tintColor": "#FF0033",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/scrn1.png",
+        "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/scrn2.png",
+        "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/scrn3.png",
+        "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/scrn4.png",
+        "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/scrn5.png"
+      ],
       "appPermissions": {
         "entitlements": [
           "application-identifier",
@@ -124,21 +112,40 @@
           "keychain-access-groups"
         ],
         "privacy": {
-          "NSBluetoothPeripheralUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
-          "NSContactsUsageDescription": "This will allow you to invite your family into your membership plan.",
           "NSBluetoothAlwaysUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+          "NSCameraUsageDescription": "To take a profile picture, allow YouTube Music to access your camera.",
+          "NSContactsUsageDescription": "This will allow you to invite your family into your membership plan.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube Music to discover and connect to devices such as your TV.",
           "NSMicrophoneUsageDescription": "This lets you include audio with your videos.",
           "NSPhotoLibraryAddUsageDescription": "To save images, allow YouTube Music to access your photo library.",
-          "NSCameraUsageDescription": "To take a profile picture, allow YouTube Music to access your camera.",
-          "NSPhotoLibraryUsageDescription": "To choose a profile picture, allow YouTube Music to access your photos.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube Music to discover and connect to devices such as your TV."
+          "NSPhotoLibraryUsageDescription": "To choose a profile picture, allow YouTube Music to access your photos."
         }
       },
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "tintColor": "#FF0033",
-      "localizedDescription": "Features:\n- Download audios, cover images\n- Remove ads\n- Background playback\n- Interface customization: Remove tabs or other elements, enable OLED mode\n- Player settings: Modify player elements, default playback mode\n- Built-in SponsorBlock\n- And much, much more\n\nYouTube Music Ultimate preferences can be found under YouTube Music settings",
+      "versions": [
+        {
+          "version": "9.11.2",
+          "minOSVersion": "16.0",
+          "date": "2026-03-19T10:30:00+03:00",
+          "size": 93340497,
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytmu_9.11.2.ipa",
+          "localizedDescription": "YouTube Music Ultimate v2.4.1\n\n- Fixes login issues\n- Adds cairo-style downloading icon"
+        },
+        {
+          "version": "7.02.2",
+          "minOSVersion": "14.0",
+          "date": "2026-03-19T10:30:00+03:00",
+          "size": 64082453,
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytmu_7.02.2.ipa",
+          "localizedDescription": "YouTube Music Ultimate v2.4.1\n\n- Fixes login issues\n- Adds cairo-style downloading icon"
+        }
+      ],
       "potatoSource": "dvntm",
-      "versionDescription": "YouTube Music Ultimate v2.4.1\n\n- Fixes login issues\n- Adds cairo-style downloading icon"
+      "version": "9.11.2",
+      "versionDate": "2026-03-19T10:30:00+03:00",
+      "versionDescription": "YouTube Music Ultimate v2.4.1\n\n- Fixes login issues\n- Adds cairo-style downloading icon",
+      "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytmu_9.11.2.ipa",
+      "size": 93340497
     }
   ],
   "news": []
