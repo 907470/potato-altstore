@@ -6,6 +6,11 @@ on:
   push:
     branches: ["main"]
 
+  # Pushes made by the sync bot don't trigger "push", so also deploy after each sync
+  workflow_run:
+    workflows: ["Generate Apps JSON Source"]
+    types: [completed]
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 

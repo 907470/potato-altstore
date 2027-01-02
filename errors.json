@@ -4,52 +4,62 @@
     {
       "name": "SpaghettiPad",
       "url": "https://api.github.com/repos/chrissotraidis/spaghettipad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "CTRPad",
       "url": "https://api.github.com/repos/chrissotraidis/ctrpad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "BallPad",
       "url": "https://api.github.com/repos/chrissotraidis/ballpad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "AnnePad",
       "url": "https://api.github.com/repos/chrissotraidis/annepad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "GalaxyPad",
       "url": "https://api.github.com/repos/chrissotraidis/galaxypad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "PaperPad",
       "url": "https://api.github.com/repos/chrissotraidis/paperpad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "HarkinianPad",
       "url": "https://api.github.com/repos/chrissotraidis/harkinianpad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "BellPad",
       "url": "https://api.github.com/repos/chrissotraidis/bellpad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "BrawlerPad",
       "url": "https://api.github.com/repos/chrissotraidis/brawlerpad/releases",
-      "reason": "Releases found, but none contained a valid .ipa file asset."
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     },
     {
       "name": "MeloNX",
       "url": "https://git.ryujinx.app/api/v1/repos/projects/MeloNX/releases",
-      "reason": "Request failed: Expecting value: line 1 column 1 (char 0)"
+      "reason": "Not fetched yet (first seed run)",
+      "keptPreviousEntries": 0
     }
   ]
 }

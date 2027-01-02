@@ -1,0 +1,42 @@
+{
+  "name": "Potato Extras 3",
+  "identifier": "com.potato.altstore.source.extras3",
+  "subtitle": "Alternate builds",
+  "description": "Auto-updated iOS source for emulators, ports, and tools.",
+  "iconURL": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3ae.png",
+  "website": "https://907470.github.io/potato-altstore/",
+  "apps": [
+    {
+      "name": "LiveContainer+SideStore (Nightly)",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "LiveContainer+SideStore - Nightly Build",
+      "localizedDescription": "Nightly releases for LiveContainer+SideStore.",
+      "iconURL": "https://github.com/LiveContainer.png",
+      "tintColor": "D0021B",
+      "versions": [
+        {
+          "version": "3.8.19",
+          "date": "2026-12-31T17:40:14Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22145596,
+          "localizedDescription": "**Commit:** [9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a](https://github.com/LiveContainer/LiveContainer/commit/9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a)\n**Message:** Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/53009779278/attempts/1).",
+          "buildVersion": "3.8.19"
+        }
+      ],
+      "potatoSource": "LiveContainer+SideStore",
+      "ipaURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+      "ipaInfo": {
+        "bundleIdentifier": "com.kdt.livecontainer",
+        "version": "3.8.19",
+        "buildVersion": "3.8.19"
+      },
+      "version": "3.8.19",
+      "versionDate": "2026-12-31T17:40:14Z",
+      "versionDescription": "**Commit:** [9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a](https://github.com/LiveContainer/LiveContainer/commit/9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a)\n**Message:** Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/53009779278/attempts/1).",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+      "size": 22145596
+    }
+  ],
+  "news": []
+}
